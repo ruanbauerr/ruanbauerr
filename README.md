@@ -1,6 +1,4 @@
-# Olá, eu sou o Ruan 👋
-
-Desenvolvedor de software com experiência prática em **mobile, web e back-end**, e atuação profissional em suporte técnico de TI.
+#Desenvolvedor de software com experiência prática em **mobile, web e back-end**, e atuação profissional em suporte técnico de TI.
 
 - 🎓 Formado em Análise e Desenvolvimento de Sistemas pela UNIPAR (2026)
 - 📚 Cursando Sistemas de Informação na UTFPR
